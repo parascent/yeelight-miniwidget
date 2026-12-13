@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Light Widget</string>
+    <string name="widget_description">Yeelight power, brightness and colour temperature over the LAN</string>
+
+    <string name="control_title">Light Widget</string>
+    <string name="control_subtitle">LAN control · no cloud account</string>
+    <string name="label_brightness">Brightness</string>
+    <string name="label_temperature">Colour temperature</string>
+    <string name="power_on_button">On — tap to turn off</string>
+    <string name="power_off_button">Off — tap to turn on</string>
+    <string name="power_unknown_button">Power state unknown — tap to switch on</string>
+    <string name="power_not_configured">Set up the bulb connection first</string>
+    <string name="button_refresh">Refresh</string>
+    <string name="button_add_widget">Add widget</string>
+    <string name="button_connection">Connection</string>
+
+    <string name="connection_title">Bulb connection</string>
+    <string name="connection_body">Enable “LAN Control” in the Yeelight app and keep the phone on the same network.</string>
+    <string name="host_hint">IP address or hostname</string>
+    <string name="port_hint">Port</string>
+    <string name="test_connection">Test</string>
+    <string name="testing">Testing…</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="default_port">55443</string>
+    <string name="error_host">Enter a valid IP address or hostname</string>
+    <string name="error_port">Port must be between 1 and 65535</string>
+    <string name="address_format">%1$s:%2$d · LAN only</string>
+
+    <string name="status_synced">Synced</string>
+    <string name="status_synced_at">Synced · %1$s</string>
+    <string name="status_unknown">Tap refresh to sync</string>
+    <string name="status_not_synced">Not synced yet</string>
+    <string name="status_not_configured">Not configured — open the app and set the bulb address</string>
+
+    <string name="widget_added">Widget added to home screen</string>
+    <string name="widget_pin_unavailable">This launcher does not support pinning widgets</string>
+    <string name="widget_turn_on">Turn bulb on</string>
+    <string name="widget_turn_off">Turn bulb off</string>
+    <string name="widget_configure">Open app to configure the bulb</string>
+    <string name="widget_power_unconfigured">Not configured — open app</string>
+    <string name="widget_open_app">Open Light Widget controls</string>
+    <string name="widget_refresh">Refresh bulb state</string>
+    <string name="widget_brightness_down">Brightness down</string>
+    <string name="widget_brightness_up">Brightness up</string>
+    <string name="widget_temp_down">Cooler</string>
+    <string name="widget_temp_up">Warmer</string>
+
+    <string name="config_title">Light Widget setup</string>
+    <string name="config_body">One bulb, controlled directly over your LAN. The connection is shared by every widget instance.</string>
+</resources>

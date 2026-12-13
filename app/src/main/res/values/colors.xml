@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0F1014</color>
+    <color name="surface">#17181D</color>
+    <color name="card">#1C1D23</color>
+    <color name="amber">#FFC46B</color>
+    <color name="on_amber">#2A1A00</color>
+    <color name="amber_container">#3A2C14</color>
+    <color name="on_amber_container">#FFE0AE</color>
+    <color name="text_primary">#F3F1EA</color>
+    <color name="text_muted">#9E9C94</color>
+    <color name="error">#FF8A80</color>
+    <color name="divider">#2A2B31</color>
+
+    <color name="widget_card">#F21A1B21</color>
+    <color name="widget_stroke">#33FFFFFF</color>
+    <color name="widget_step">#26272E</color>
+    <color name="widget_track">#3A3A3C</color>
+    <color name="icon_bg">#14151A</color>
+</resources>

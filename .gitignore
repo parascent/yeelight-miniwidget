@@ -1,0 +1,18 @@
+# Generated Gradle/Android build outputs and caches
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific SDK path
+local.properties
+
+# IDE files
+.idea/
+*.iml
+
+# OS noise
+.DS_Store
